@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Datang di Website Saya</title>
+
+    <style>
+        /* Desain Dasar halaman*/
+        body {
+            font-family: Times New Roman;
+            background-color: pink;
+            color: black;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Container Utama agar isi berada ditengah */
+        .main-wrapper {
+        
+            width: 700px;
+        }
+
+        /* Tampilan Artikel */
+        article {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        /* Memberikan efek ketika kursor ditekan */
+        article:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Judul */
+        h1 {
+            color: darkblue;
+            margin-top: 0;
+        }
+
+        h2 {
+            color: crimson;
+            border-bottom: 2px solid lightgray;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: palevioletred;
+        }
+
+        .sub-title {
+            color: black;
+            font-weight: 500;
+        }
+
+        /* Tabel */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid lightgray;
+        }
+
+         /* memberikan efek */
+        tr:hover {
+            background-color: snow;
+        }
+
+        /* Hobi */
+        .hobi ul {
+            list-style: none; 
+            padding: 0;
+            display: flex;
+            gap: 10px;
+        }
+
+        .hobi li {
+            background-color: paleturquoise;
+            color: maroon;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.2s;
+        }
+          /* efek */
+        .hobi li:hover {
+            background-color: palevioletred;
+            color: white;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+
+        <!-- Header -->
+        <article>
+            <h1>Rianti Nuraeni</h1>
+            <p class="sub-title">Mahasiswa Teknik Informatika UNINUS</p>
+        </article>
+
+        <!-- Tentang Saya -->
+        <article>
+            <h2>Tentang Saya</h2>
+
+            <p>
+                Halo! Saya Rianti, seorang mahasiswi Program Studi Teknik Informatika di
+                Universitas Islam Nusantara (UNINUS) kelas Reguler A.2/1.
+                Saya senang mempelajari pemrograman, sistem operasi, dan teknologi.
+                Selain itu, saya juga memiliki hobi membaca novel, mendengarkan musik,
+                menonton film, dan belajar hal-hal baru.
+            </p>
+
+            <table>
+                <tr>
+                    <td><b>Nama Lengkap</b></td>
+                    <td>Rianti Nuraeni</td>
+                </tr>
+
+                <tr>
+                    <td><b>Status</b></td>
+                    <td>Mahasiswa Aktif</td>
+                </tr>
+
+                <tr>
+                    <td><b>Program Studi</b></td>
+                    <td>Teknik Informatika</td>
+                </tr>
+
+                <tr>
+                    <td><b>Kampus</b></td>
+                    <td>Universitas Islam Nusantara (UNINUS)</td>
+                </tr>
+            </table>
+        </article>
+
+        <!-- Hobi -->
+        <article class="hobi">
+            <h3>Hobi</h3>
+
+            <ul>
+                <li onclick="cekHobi('Membaca','📖 Membaca novel melatih imajinasi dan fokus.')">
+                    Membaca
+                </li>
+
+                <li onclick="cekHobi('Mendengarkan Musik','🎵 Musik membantu saya lebih fokus saat belajar.')">
+                    Mendengarkan Musik
+                </li>
+
+                <li onclick="cekHobi('Menonton Film','🎬 Menonton film menjadi hiburan setelah belajar.')">
+                    Menonton Film
+                </li>
+
+                <li onclick="cekHobi('Belajar Hal Baru','🚀 Saya senang mempelajari hal-hal baru.')">
+                    Belajar Hal Baru
+                </li>
+            </ul>
+        </article>
+
+    </div>
+
+    <script>
+        function cekHobi(namaHobi, pesan) {
+            alert("Hobi yang dipilih: " + namaHobi + "\n\n" + pesan);
+        }
+    </script>
+
+</body>
+</html>
